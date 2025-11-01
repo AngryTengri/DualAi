@@ -1,0 +1,2 @@
+-- The flag column already exists in matches table, so we just need to ensure it's being used correctly
+-- No schema changes needed, the issue is in the application logic

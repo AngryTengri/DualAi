@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 96%;
+    --foreground: 0 0% 5%;
+
+    --card: 0 0% 92%;
+    --card-foreground: 0 0% 5%;
+
+    --popover: 0 0% 92%;
+    --popover-foreground: 0 0% 5%;
+
+    --primary: 0 0% 5%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 0 0% 88%;
+    --secondary-foreground: 0 0% 5%;
+
+    --muted: 0 0% 88%;
+    --muted-foreground: 0 0% 35%;
+
+    --accent: 0 0% 85%;
+    --accent-foreground: 0 0% 5%;
+
+    --destructive: 0 84% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 80%;
+    --input: 0 0% 90%;
+    --ring: 0 0% 60%;
+
+    --radius: 0.25rem;
+
+    /* Attack colors - Red */
+    --attack-bg: 0 72% 51%;
+    --attack-fg: 0 0% 100%;
+    --attack-canvas: 0 100% 97%;
+    --attack-life: 0 72% 51%;
+    
+    /* Defend colors - Blue */
+    --defend-bg: 221 83% 53%;
+    --defend-fg: 0 0% 100%;
+    --defend-canvas: 221 100% 97%;
+    --defend-life: 221 83% 53%;
+    
+    /* Neutral UI - Light theme */
+    --panel-bg: 0 0% 92%;
+    --panel-border: 0 0% 80%;
+  }
+
+  .dark {
+    --background: 0 0% 10%;
+    --foreground: 0 0% 98%;
+
+    --card: 0 0% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 10%;
+
+    --secondary: 0 0% 18%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 18%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 0 0% 18%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 0 0% 83%;
+
+    /* Attack colors - crimson/red */
+    --attack-bg: 355 65% 45%;
+    --attack-fg: 0 0% 98%;
+    --attack-canvas: 355 45% 40%;
+    --attack-life: 0 84% 50%;
+    
+    /* Defend colors - sage/green */
+    --defend-bg: 140 30% 45%;
+    --defend-fg: 0 0% 98%;
+    --defend-canvas: 140 25% 40%;
+    --defend-life: 140 60% 40%;
+    
+    /* Neutral UI */
+    --panel-bg: 0 0% 15%;
+    --panel-border: 0 0% 20%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Share Tech Mono', monospace;
+  }
+}

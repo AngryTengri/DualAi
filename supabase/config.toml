@@ -1,0 +1,4 @@
+project_id = "srnorxhjxchkjvbknfuv"
+
+[functions.defender-stream]
+verify_jwt = false
